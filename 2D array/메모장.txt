@@ -1,0 +1,7 @@
+    int arr[3][4];
+    
+    int count = 1;
+
+    *((*(arr+1) + 2)) = 2;
+
+    std::cout << arr[1][2] << std::endl;

@@ -1,0 +1,23 @@
+    nextSpace->value = value;
+    std::cout << "'" << nextSpace << "'에 " << nextSpace->value << " 할당" << std::endl;
+
+    Space* space = new Space;
+
+    nextSpace->nextSpace = space;
+
+    nextSpace = space;
+    
+============
+    count++;
+    
+    topNodePtr->value = value;
+
+    Node* newNodePtr = new Node;
+    newNodePtr->nextNodePtr = topNodePtr;
+    topNodePtr = newNodePtr;
+
+    std::cout << topNodePtr << std::endl;
+
+    ======
+
+    Node* topNodePtr = new Node;

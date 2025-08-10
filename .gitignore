@@ -1,0 +1,5 @@
+# 빌드 결과물 제외
+build/
+
+# VS Code 설정 제외
+.vscode/
